@@ -1,0 +1,1 @@
+employee_sample_raw.csv is synthetic sample data generated for this educational project.\n
